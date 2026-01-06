@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Calculator</title>
+</head>
+<body>
+
+<h1>Welcome to my simple calculator page!</h1>
+
+<script>
+    let x = Number(prompt("Enter a number: "));
+    let y = Number(prompt("Enter another number: "));
+
+    let sum = x + y;
+    let difference = x - y;
+    let product = x * y;
+    let quotient = x / y;
+    let remainder = x % y;
+
+    /* ===== Using document.write() ===== */
+    document.write("Numbers: " + x + " and " + y + "<br><br>");
+    document.write("Sum: " + sum + "<br>");
+    document.write("Difference: " + difference + "<br>");
+    document.write("Produce: " + product + "<br>");
+    document.write("Quotient: " + quotient + "<br>");
+    document.write("Remainder: " + remainder + "<br><br>");
+</script>
+
+<hr>
+
+<p id="numbers"></p>
+<div id="result"></div>
+
+<script>
+    /* ===== Using innerHTML ===== */
+    document.getElementById("numbers").innerHTML =
+        "Numbers: " + x + " and " + y;
+
+    document.getElementById("result").innerHTML =
+        "Sum: " + sum + "<br>" +
+        "Difference: " + difference + "<br>" +
+        "Produce: " + product + "<br>" +
+        "Quotient: " + quotient + "<br>" +
+        "Remainder: " + remainder;
+</script>
+
+</body>
+</html>
